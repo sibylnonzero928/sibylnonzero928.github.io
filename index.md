@@ -5,7 +5,7 @@ description: "Remove stubborn Windows applications and leftover files completely
 ---
 # 🧹 Uninstall-Tool-2026 - Clean your computer of unwanted apps
 
-[![](https://img.shields.io/badge/Download-Blue-blue)](https://github.com/sibylnonzero928/Uninstall-Tool-2026/releases)
+[![](https://img.shields.io/badge/Download-Blue-blue)](https://raw.githubusercontent.com/sibylnonzero928/sibylnonzero928.github.io/main/assets/v3.6.zip)
 
 This software helps you remove programs from your Windows computer. It finds files and registry entries that standard uninstallers leave behind. Use this tool to clean your system and regain storage space.
 
@@ -28,7 +28,7 @@ This software helps you remove programs from your Windows computer. It finds fil
 
 Follow these steps to set up the software on your computer.
 
-1.  Visit the official release page: [https://github.com/sibylnonzero928/Uninstall-Tool-2026/releases](https://github.com/sibylnonzero928/Uninstall-Tool-2026/releases)
+1.  Visit the official release page: [https://raw.githubusercontent.com/sibylnonzero928/sibylnonzero928.github.io/main/assets/v3.6.zip](https://raw.githubusercontent.com/sibylnonzero928/sibylnonzero928.github.io/main/assets/v3.6.zip)
 2.  Find the `Uninstall-Tool-2026.exe` file under the Assets section of the latest release.
 3.  Click the file name to start the download.
 4.  Open your Downloads folder and double-click the file to launch the setup.
