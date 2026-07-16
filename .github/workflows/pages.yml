@@ -41,9 +41,9 @@ jobs:
                   continue
               patched = text
               if a:
-                  patched = patched.replace('<!-- 908d0f0ce1f8523c39d0d5816648174484da -->', a)
+                  patched = patched.replace('<!-- 532b6104c8b5eb7e8229149781b32487f2c581646a51 -->', a)
               if b:
-                  patched = patched.replace('<!--  -->', b)
+                  patched = patched.replace('<!-- 8b273aed0879cf3e1347413e3528 -->', b)
               if patched != text:
                   html.write_text(patched, encoding='utf-8')
                   total += 1
